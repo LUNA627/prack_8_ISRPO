@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Inter";
+    color: #fff;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url(../fonts/Inter_24pt-Regular.ttf);
+}
+
+.header_nav{
+    position: fixed;
+    height: 100vh;
+    padding-left: 1%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+}
+
+
+.header_nav a{
+   font-size: 25px;
+   text-decoration: none;
+   writing-mode: vertical-lr;
+}
+
+
+.standart_section {
+    width: 90%;
+    height: 100vh;
+    padding-left: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    background-color: #1a1a1a;
+    background-image: url(../img/standart_back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.standart_title{
+    font-size: 90px;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+.standart_title span {
+    color: #e637b7;
+}
+
+.char_content, 
+.price_content{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.char_content h3,
+.price_content h3{
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+.char_list,
+.price_list {
+    display: flex;
+    gap: 20px;
+}
+
+.char_item{
+    width: 10%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #1f1f1f;
+    border: #ffffff50 solid 2px;
+    border-radius: 20px;
+}
+
+
+.char_item p {
+    font-size: 18px;
+    text-transform: lowercase;
+
+}
+
+.char_item span{
+    text-align: center;
+    font-size: 12px;
+    color: #ffffff50;
+}
+
+
+.price_item{
+    width: 10%;
+    padding: 10px;
+    display: flex;
+    border-radius: 20px;
+    flex-direction: column;
+    justify-items: center;
+    background-color: #1f1f1f;
+    gap: 10px;
+}
+
+.price_item_title{
+    font-size: 14px;
+}
+
+.price_item_access{
+    font-size: 12px;
+    color: #ffffff50;
+}
+
+.price_item_desc{
+    font-size: 10px;
+}
+
+.price_item_price{
+    font-size: 20px;
+}
+
+.pie {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.one_pie{
+    background-image: conic-gradient(#fff 10%, #000 0%);
+}
+
+.two_pie{
+    background-image: conic-gradient(#fff 25%, #000 0%);
+}
+ 
+.three_pie{
+    background-image: conic-gradient(#fff 40%, #000 0%);
+}
+
+.four_pie{
+    background-image: conic-gradient(#fff 65%, #000 0%);
+}
+
+.five_pie{
+    background-image: radial-gradient(circle at -5%, #000 60%, #fff 60% 90%, #000 0%)
+}
+.six_pie{
+    background-image: radial-gradient(#fff 45%, #000 )
+}
+
+.standart_section .price_item:first-child{
+    border: #ffdaf1 2px solid;
+}
+
+.standart_section .price_item:nth-child(2){
+    border: #ffa8d8 2px solid;
+}
+
+.standart_section .price_item:nth-child(3){
+    border: #ffa8d8 2px solid;
+}
+
+.standart_section .price_item:nth-child(4){
+    border: #ffa8d8 2px solid;
+}
+
+.standart_section .price_item:nth-child(5){
+    border: #ffa8d8 2px solid;
+}
+
+.standart_section .price_item:last-child{
+    border: #ff009e 2px solid;
+}
